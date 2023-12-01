@@ -13,5 +13,5 @@ Welcome to the bioacoustic-dashboard wiki!
 
 # Documentation
 
-* Expected input formats
-* Input data sources (current and prospective)
+* [Expected input formats](https://github.com/orcasound/bioacoustic-dashboard/wiki/Expected-input-formats)
+* [Input data sources](https://github.com/orcasound/bioacoustic-dashboard/wiki/Input-data-sources) (current and prospective)
