@@ -1,4 +1,6 @@
-Welcome to the bioacoustic-dashboard wiki!
+Welcome to SeaStats! 
+
+We hope this wiki for the bioacoustic-dashboard repo will help you understand the context for the open source project and some details of the underlying marine bioacoustic data that may help designers, developers, and users understand and improve SeaStats over time.
 
 # Chronology
 
